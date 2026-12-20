@@ -1,0 +1,6 @@
+{
+  "name": "GrtACarat",
+  "description": "Luxury fine jewellery and diamond house offering curated ready-to-ship collections, engagement rings, bespoke atelier creations, and natural or lab-grown diamonds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
